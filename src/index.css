@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080f1e;
+  color: white;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+::selection {
+  background: #f97316;
+  color: white;
+}
+
+/* Profile Animation */
+
+@keyframes profileFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes profileGlow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 15px rgba(249, 115, 22, 0.25);
+  }
+
+  50% {
+    box-shadow: 0 0 35px rgba(249, 115, 22, 0.65);
+  }
+}
+
+.profile-card {
+  animation: profileFloat 4s ease-in-out infinite;
+  transition: all 0.4s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  animation-play-state: paused;
+}
+
+.profile-photo {
+  animation: profileGlow 3s ease-in-out infinite;
+  transition: transform 0.5s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.06);
+}
