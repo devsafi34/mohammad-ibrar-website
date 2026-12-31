@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammad-ibrar-website-ztdi.vercel.app/sitemap.xml
