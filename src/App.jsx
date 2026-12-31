@@ -4,14 +4,38 @@ import React from 'react'
 const phone = "923259114340"
 
 const services = [
-  "Electrical Installation & Maintenance",
-  "Solar System Installation",
-  "UPS Installation & Maintenance",
-  "Complete Electrical Wiring",
-  "Commercial Plaza Electrical Work",
-  "Electrical Fault Finding & Repair",
-  "Electrical Panels & Distribution Systems",
-  "Residential & Commercial Electrical Solutions"
+  {
+    title: "Electrical Installation & Maintenance",
+    description: "Professional electrical installation, inspection and maintenance for homes and commercial buildings."
+  },
+  {
+    title: "Solar System Installation",
+    description: "Solar panel installation and energy solutions for residential and commercial properties."
+  },
+  {
+    title: "UPS Installation & Maintenance",
+    description: "UPS installation, troubleshooting and maintenance to support reliable backup power."
+  },
+  {
+    title: "Complete Electrical Wiring",
+    description: "Electrical wiring solutions for new buildings, homes, offices and commercial spaces."
+  },
+  {
+    title: "Commercial Plaza Electrical Work",
+    description: "Electrical installation and maintenance solutions for commercial plazas and buildings."
+  },
+  {
+    title: "Electrical Fault Finding & Repair",
+    description: "Identification and repair of common electrical faults and power issues."
+  },
+  {
+    title: "Electrical Panels & Distribution Systems",
+    description: "Electrical panel installation and power distribution system solutions."
+  },
+  {
+    title: "Residential & Commercial Electrical Solutions",
+    description: "Electrical services for residential properties, offices and commercial spaces in Peshawar."
+  }
 ]
 
 function App() {
@@ -51,9 +75,11 @@ function App() {
           </p>
 
           <h2 className="text-5xl font-extrabold leading-tight md:text-6xl">
-            Powering Your
-            <span className="block text-orange-500">Future With</span>
-            Smart Energy.
+            Mohammad Ibrar
+            <span className="block text-orange-500">
+              Electrical Engineer
+            </span>
+            & Solar Specialist in Peshawar
           </h2>
 
 
@@ -101,10 +127,14 @@ function App() {
           <p className="font-bold uppercase tracking-widest text-orange-500">About Me</p>
           <h2 className="mt-4 text-4xl font-bold">Meet Mohammad Ibrar</h2>
           <p className="mx-auto mt-7 max-w-3xl leading-8 text-gray-400">
-            Mohammad Ibrar provides electrical installation,
-            solar system solutions, UPS installation and electrical
-            maintenance services. With 3 years of experience,
-            he works on residential and commercial electrical projects.
+            Mohammad Ibrar is an Electrical Engineer and Solar System
+            Specialist based in Peshawar, Pakistan. With 5+ years of
+            experience, he provides residential and commercial electrical
+            services, including solar panel installation, electrical wiring,
+            UPS installation, maintenance, electrical panel installation,
+            and electrical fault finding and repair.
+            His goal is to provide reliable and efficient electrical
+            solutions for homes and businesses in Peshawar.
           </p>
         </div>
       </section>
@@ -114,7 +144,7 @@ function App() {
 
           <div className="rounded-2xl border border-orange-500/30 bg-white/5 p-8 text-center transition hover:border-orange-500">
             <h3 className="text-5xl font-extrabold text-orange-500">
-              03+
+              05+
             </h3>
             <p className="mt-3 text-lg font-bold text-white">
               Years of Experience
@@ -245,7 +275,13 @@ function App() {
               <span className="text-sm font-bold text-orange-500">
                 0{index + 1}
               </span>
-              <h3 className="mt-3 font-bold leading-7">{service}</h3>
+              <h3 className="mt-3 font-bold leading-7">
+                {service.title}
+              </h3>
+
+              <p className="mt-3 text-sm leading-6 text-gray-400">
+                {service.description}
+              </p>
               <a href={`https://wa.me/${phone}`}
                 className="mt-5 inline-block text-sm text-orange-400 hover:text-orange-300">
                 Contact for service →
@@ -264,8 +300,11 @@ function App() {
           </p>
 
           <h2 className="mt-4 text-3xl font-bold">
-            Find Us Here
+            Electrical & Solar Services in Peshawar
           </h2>
+          <p className="mt-3 text-orange-400">
+            Serving Residential & Commercial Customers in Peshawar.
+          </p>
 
           <div className="mt-8 rounded-2xl border border-white/10 bg-[#080f1e] p-8">
             <div className="text-4xl">📍</div>
@@ -288,9 +327,11 @@ function App() {
         <div className="mx-auto max-w-4xl rounded-3xl border border-white/10 bg-[#101a2c] p-10 text-center">
           <p className="font-bold uppercase tracking-widest text-orange-500">Contact Me</p>
           <h2 className="mt-4 text-4xl font-bold">Let's Work Together</h2>
-          <p className="mt-5 text-gray-400">
-            Need electrical, solar or UPS installation services?
-            Get in touch today.
+          <p className="mx-auto mt-5 max-w-2xl leading-7 text-gray-400">
+            Looking for a reliable Electrical Engineer in Peshawar?
+            Contact Mohammad Ibrar for electrical installation,
+            solar system solutions, UPS maintenance and wiring
+            services for residential and commercial properties.
           </p>
 
           <p className="mt-8 text-lg font-bold">03259114340</p>
